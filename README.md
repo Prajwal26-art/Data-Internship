@@ -16,3 +16,11 @@ A hands-on 14-day Data Analytics portfolio covering Python programming, explorat
 - **Data Visualization:** Matplotlib and Seaborn charts (`Copy of Day11_Matplotlib_visualization.ipynb`, `Day12_Seaborn.ipynb`)
 - **Power BI & DAX:** Sales dashboard and DAX measures (`Database_day13.pbix`, `Day14_PowerBI_DAX_Dashboard.pbix`)
 -
+## Portfolio Highlights (Days 17–19)##:
+- ** ML algorithms (Day17_ML_Algorithms.ipynb), model evaluation & comparison (Day18_Model_Evaluation.ipynb),
+- **  ani preprocessing/tuning pipeline (Day19_Feature_Engineering_Pipeline.ipynb).
+
+## Day 20 Foundation Mini-Project section ## :
+- ** Dataset (day20_sales_data.csv), notebook (Day20_Foundation_Mini-Project.ipynb,
+- ** Linear Regression R² ~0.873), SQL queries (day20_analysis.sql),
+- ** Power BI dashboard (Day20_Mini_Project_Dashboard.pbix), ani key findings (Books top revenue category).
