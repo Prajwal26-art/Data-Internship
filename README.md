@@ -24,3 +24,54 @@ A hands-on 14-day Data Analytics portfolio covering Python programming, explorat
 - ** Dataset (day20_sales_data.csv), notebook (Day20_Foundation_Mini-Project.ipynb,
 - ** Linear Regression R² ~0.873), SQL queries (day20_analysis.sql),
 - ** Power BI dashboard (Day20_Mini_Project_Dashboard.pbix), ani key findings (Books top revenue category).
+
+
+
+## Retail Sales Customer Analysis ## 
+# Day 07: Sales Trends & Product Category Analysis
+
+## Objective
+Analyze yearly, quarterly, and monthly revenue momentum (including MoM growth) and evaluate product category shares, top SKUs, and discount-tier margin impact using `retail_analytics_db.retail_sales`.
+
+## Deliverables
+- `SQL/Day07_Sales_Trends_Queries.sql`
+- `Reports/Day07_Sales_Trends_Summary.md`
+
+## Key Takeaways
+- **Peak Month / Quarter:** Add exact period and revenue from your SQL result tab
+- **Top Category by Sales Share:** Add Rank 1 category and share % from your SQL result tab
+- **Margin vs. Discount Insight:**
+  - `0% (No Discount)`: 1,352 orders, ₹30,207,945.14 sales, 24.76% margin, 0 loss orders
+  - `1–10%`: 2,616 orders, ₹53,908,141.00 sales, 18.41% margin, 169 loss orders
+  - `11–20%`: 2,683 orders, ₹51,210,238.75 sales, 8.54% margin, 872 loss orders
+  - `20%+`: 1,349 orders, ₹22,666,946.23 sales, -0.24% margin, 670 loss orders
+
+  ## Margin vs. Discount Insight
+- **0% (No Discount):** 1,352 orders, ₹30,207,945.14 sales, 24.76% margin, 0 loss orders.
+- **1–10%:** 2,616 orders, ₹53,908,141.00 sales, 18.41% margin, 169 loss orders.
+- **11–20%:** 2,683 orders, ₹51,210,238.75 sales, 8.54% margin, 872 loss orders (highest loss-order count).
+- **20%+:** 1,349 orders, ₹22,666,946.23 sales, -0.24% margin (overall negative margin), 670 loss orders.
+- 
+-
+# Day 06: SQL Database Setup & Core Queries
+
+## Objective
+Set up `retail_analytics_db` in MySQL Workbench, load the cleaned 8,000-record retail dataset into `retail_sales`, and verify core KPI parity against the Day 05 Python summary.
+
+## Deliverables
+- `SQL/Database_Creation.sql` — Database, `retail_sales` table, primary key, and indexes
+- `SQL/Day06_Core_Queries.sql` — Row-count, uniqueness, date-range, KPI, category, loss-order, and null checks
+- `Reports/Day06_SQL_Setup_Notes.md` — Setup and validation notes
+
+## Schema & Import Notes
+- **Primary Key:** `OrderID`
+- **Indexes:** `OrderDate`, `ProductCategory`, `Region`, `CustomerID`
+- **Import Method:** Table Data Import Wizard using `Cleaned_Retail_Data.csv` with `Truncate table before import`
+- **Cleanup:** Removed stray trailing `retail_sales` line after table creation before running queries
+
+## Validation Checklist
+- [ ] `total_rows` = 8,000 and `unique_orders` = 8,000
+- [ ] `null_order_id`, `null_order_date`, and `null_sales` = 0
+- [ ] `total_sales`, `total_profit`, `profit_margin_pct`, `aov`, `return_rate_pct`, and `avg_rating` match Day 05 KPIs
+
+
