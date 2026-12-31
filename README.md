@@ -75,3 +75,32 @@ Set up `retail_analytics_db` in MySQL Workbench, load the cleaned 8,000-record r
 - [ ] `total_sales`, `total_profit`, `profit_margin_pct`, `aov`, `return_rate_pct`, and `avg_rating` match Day 05 KPIs
 
 
+# Day 08: Customer & Regional Performance Analysis
+
+## Objective
+Evaluate regional revenue shares, top-performing cities, customer segments, high-value customers, and channel/payment profitability in `retail_analytics_db.retail_sales`.
+
+## Deliverables
+- `SQL/Day08_Customer_Regional_Queries.sql`
+- `Reports/Day08_Customer_Regional_Summary.md`
+
+## Key Findings
+- **Top Region:** Add Rank 1 region, sales share %, and margin %
+- **Leading Cities:** Add top city per region from Query 2
+- **Best Segment:** Add highest `revenue_per_customer` and margin % segment
+- **Watchouts:** Highlight any region/channel with high `return_rate_pct` or `loss_orders`
+
+# Day 09: Returns, Delivery & Margin Bleed Analysis
+
+## Objective
+Identify root causes behind returns, shipping/delivery friction, and negative-profit orders in `retail_analytics_db.retail_sales`.
+
+## Deliverables
+- `SQL/Day09_Returns_Margin_DeepDive.sql`
+- `Reports/Day09_Returns_Margin_Summary.md`
+
+## Key Findings
+- **Highest Return Category:** Add category, return_rate_pct, and returned_sales_value
+- **Top Return Reason:** Add most frequent ReturnReason
+- **Delivery Delay Impact:** Compare 0-2 days vs 6+ days return_rate_pct
+- **Biggest Margin Bleed:** Add ProductCategory + discount_tier with largest loss_amount
