@@ -113,3 +113,19 @@ Identify root causes behind returns, shipping/delivery friction, and negative-pr
 - `ORD0004687` (West | Furniture – Mixer | 25% discount): -₹10,705.39 profit (Not returned)
 
 **Key Takeaway:** The steepest losses are driven by **20–25% discounting** pushing `SalesAmount` below `CostAmount`, even when orders are **not returned**.
+
+# Day 10: SQL Views & Dashboard Data Layer
+
+## Objective
+Create reusable, dashboard-ready SQL views in `retail_analytics_db` to power Power BI / Tableau / Excel visuals without duplicating heavy aggregation logic.
+
+## Views Created
+- `vw_monthly_kpis`: Monthly revenue, profit, margin %, unique customers, and return rate.
+- `vw_category_discount_perf`: Category × discount-tier sales, margin %, and loss-order counts.
+- `vw_region_channel_summary`: Region, sales channel, and customer segment KPI breakdown.
+
+## Verification Status
+- `vw_monthly_kpis`: Verified (green tick)
+- `vw_category_discount_perf`: Verified (green tick)
+- `vw_region_channel_summary`: Verified (green tick)
+-
